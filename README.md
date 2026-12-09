@@ -16,7 +16,7 @@ title: "My article"
 description: "A concise summary for search engines and article listings."
 date: "2026-10-18"
 lang: en
-category: TECH
+category: TECH|NON_TECH
 tags: [linux, networking]
 ---
 ```
