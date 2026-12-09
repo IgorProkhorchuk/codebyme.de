@@ -3,7 +3,7 @@ title: 'Sonderzeichen auf Deutsch'
 description: 'Eine Übersicht über die wichtigsten Sonderzeichen für die, die Deutsch lernen.'
 date: '2025-11-03'
 lang: de
-category: LIFE
+category: NON_TECH
 tags: ['Deutsch lernen', 'Sonderzeichen', 'Tastatur', 'Computer', 'Tippen']
 ---
 
